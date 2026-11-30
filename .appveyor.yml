@@ -69,7 +69,7 @@ install:
       'wormies-au-helpers' = '0.4.1'
       'chocolatey-compatibility.extension' = '1.0.0'
       'chocolatey-core.extension' = '1.4.0'
-      'autohotkey.portable' = '2.0.31'
+      'autohotkey.portable' = '2.0.33'
       'chocolatey-misc-helpers.extension' = '0.0.4'
       'chocolatey-community-validation.extension' = '0.2.0'
     }.GetEnumerator() | ForEach-Object {
