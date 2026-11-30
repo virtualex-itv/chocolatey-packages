@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://zoom.us/download/vdi/7.0.14.27210/ZoomInstallerVDI.msi?archType=x64'
-$checksum64 = '60c038a757dc6cbcbf97b0160e9be294ba3d5084609532c746848dd9f45dac0c'
+$url64      = 'https://zoom.us/download/vdi/7.2.10.27220/ZoomInstallerVDI.msi?archType=x64'
+$checksum64 = 'eff98dd92d78969f4d3a11aeb1a7f30b137111bd8e095c741a9d528acdafdd27'
 
 if (-not [Environment]::Is64BitOperatingSystem) { throw 'Zoom publishes no 32-bit VDI client installer.' }
 
