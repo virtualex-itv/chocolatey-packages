@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir = Split-Path $MyInvocation.MyCommand.Definition
 
-$url64         = 'https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-amd64.zip'
-$checksum64    = 'f48d8f8f9ebe903ab5027ed067652f2cc1db94bc206976430133b905dcd8e8c7'
-$urlArm64      = 'https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-windows-arm64.zip'
-$checksumArm64 = 'fae351336c8d5f30f93cc3ccdec16d1ed7851d68cdd6656d41955cc31a447c9d'
+$url64         = 'https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip'
+$checksum64    = '127128b0b996b289f83515cf623665c720260cbfbb3546fbf5954e5f50b7b45f'
+$urlArm64      = 'https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip'
+$checksumArm64 = '30ba340886f9841ba92b6b53c486356ba80d6f8646894e7397cce73d7b5d22a3'
 
 if (-not [Environment]::Is64BitOperatingSystem) { throw 'age publishes no 32-bit Windows build.' }
 
