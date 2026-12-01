@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url      = 'https://github.com/LesFerch/WinSetView/releases/download/3.2.1/WinSetView-Setup.exe'
-$checksum = '5f6499102ec46100d6460e402aee117c79860c453c5458985e0122f70a184dfb'
+$url      = 'https://github.com/LesFerch/WinSetView/releases/download/3.2.2/WinSetView-Setup.exe'
+$checksum = '3d5e544d88ccd30ab986b3c5cfcf55387ee632559cbb747586bf65a474ff80e7'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
