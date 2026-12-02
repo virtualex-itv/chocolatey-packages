@@ -3,7 +3,7 @@
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                   = 'https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.exe'
-$checksum              = '883399CFC1D45A38BC70D584DC4349FE031CF2402F8B17DC78812B3BB674E06C'
+$checksum              = '474E331FD69C62B04AF1AAA931D2D22E82707DE96400EE2DD8EAE4BE3DDD2695'
 $checksumType          = 'sha256'
 
 # operating system check

@@ -3,7 +3,7 @@
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                    = 'https://stardock.cachefly.net/software/DeskScapes/DeskScapes2026/DeskScapes2026_setup.exe'
-$checksum               = 'dcd31ccda536ab66b1b1212faeeccde14dad99bec23ca0d2a8f25d82bd08ff30'
+$checksum               = '811ab3a5b7ff2739ee191b453f2face7e72b2fa234fef9bb2478f443c81f9d76'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
