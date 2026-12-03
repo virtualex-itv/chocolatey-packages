@@ -7,7 +7,7 @@ $packageArgs = @{
   fileType      = "EXE"
   url           = "https://download.garmin.com/omt/express/GarminExpress.exe"
 
-  checksum      = 'ECB26403FDF13F2D2158BA9E6F4FB7C9DEE7BDC75F81C3A7A764F4B08629BC98'
+  checksum      = 'EB990373F11964EC38628C27C6C844CD2EEEA76758024DA0BCA2D34D00B75EBD'
 
   checksumType  = 'sha256'
   silentArgs    = '/quiet /norestart'

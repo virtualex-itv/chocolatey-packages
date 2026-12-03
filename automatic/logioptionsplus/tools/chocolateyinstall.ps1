@@ -3,10 +3,10 @@
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                   = 'https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.exe'
-$checksum              = 'EBDC8C4D9647A9D17652D2129563C4251D8C74ADEEE5D3DEDCA4551633437F7A'
+$checksum              = '76CEEF2C2E1D6F5A7FAC12F9B578065B59C766C12F6340ACC32C1129F2685FC9'
 $checksumType          = 'sha256'
 $urlOffline            = 'https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer_offline.exe'
-$checksumOffline       = 'BCFF70D8A90F2DA24116821186B52DAFDA0E1AC61CB6F558D450B41E212D517A'
+$checksumOffline       = 'D26FB48F5EA0C219D3657FA51C7E9EC0F24D0562F61A4EED4B6159ACB0540B8E'
 
 $pp = Get-PackageParameters
 
