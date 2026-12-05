@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir = Split-Path $MyInvocation.MyCommand.Definition
 
-$url64      = 'https://github.com/tw93/Mole/releases/download/V1.47.0-windows/mole-1.47.0-x64.zip'
-$checksum64 = 'fdb3914ed3fa3592367bad8e68164f897032d66a0a69b26a8e1662f8efa1a149'
+$url64      = 'https://github.com/tw93/Mole/releases/download/V1.48.0-windows/mole-1.48.0-x64.zip'
+$checksum64 = '589749c3d32897ae67093db193d1c1d5a901488b4098abfb31031ce9e16fd7f7'
 
 if (-not [Environment]::Is64BitOperatingSystem) { throw 'Mole is only released for 64-bit Windows.' }
 
