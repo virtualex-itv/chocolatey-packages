@@ -3,7 +3,7 @@
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                    = 'https://stardock.cachefly.net/software/Start11/v3/Start11v3_Setup.exe'
-$checksum               = '3888ae72a16952ba09d052746f2d79054171d65b5996832ac655c7489a3b42e7'
+$checksum               = '20e20929b9710e68ae72a5facc0cddcd541690f1929ce4094c29ddd89d81b0f4'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
