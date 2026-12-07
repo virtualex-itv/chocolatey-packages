@@ -3,7 +3,7 @@ Import-Module "$env:ChocolateyInstall\helpers\chocolateyInstaller.psm1"
 Import-Module "$PSScriptRoot\..\..\scripts\au_extensions.psm1"
 
 $releases = 'https://www.logitechg.com/en-us/software/ghub'
-$feedBase = 'https://updates.ghub.logitechg.com/pipeline/v2/update/ghub13/win'
+$feedBase = 'https://updates.ghub.logitechg.com/pipeline/v2/update/ghub14/win'
 
 function GetChecksum([string]$Url32) {
   $fileName = Split-Path -Leaf $Url32
