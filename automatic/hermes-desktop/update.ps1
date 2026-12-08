@@ -21,9 +21,25 @@ function global:au_GetLatest {
   # Normalize to match NuGet's on-disk nupkg filename so AU's GitReleases plugin can find it.
   $version = ConvertTo-NuGetVersion $version
 
+  # MSIX: the vendor's stable channel record points to a build manifest that carries the bundle checksum.
+  $base = 'https://hermes-assets.nousresearch.com'
+  $channel = Invoke-RestMethod -Uri "$base/releases/channels/stable.json" -UseBasicParsing
+  $bytes = (New-Object System.Net.WebClient).DownloadData("$base/$($channel.head.manifestKey)")
+  $hash = [BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($bytes)).Replace('-', '')
+  if ($hash -ne $channel.head.sha256) { throw 'The build manifest does not match the checksum in the stable channel record' }
+  $manifest = [Text.Encoding]::UTF8.GetString($bytes) | ConvertFrom-Json
+  if ((ConvertTo-NuGetVersion $manifest.request.version) -ne $version) {
+    Write-Warning "The GitHub release ($version) and the MSIX stable channel ($($manifest.request.version)) differ; waiting."
+    return 'ignore'
+  }
+  $msix = @($manifest.packages | Where-Object { $_.platform -eq 'win32' -and $_.arch -eq 'x64' })[0]
+  if (-not $msix.artifact.key -or $msix.artifact.sha256 -notmatch '^[a-f0-9]{64}$') { throw 'No Windows bundle with a checksum in the build manifest' }
+
   @{
-    Version = $version
-    URL64   = 'https://hermes-assets.nousresearch.com/Hermes-Setup.exe'
+    Version      = $version
+    URL64        = "$base/Hermes-Setup.exe"
+    URLMsix      = "$base/$($msix.artifact.key)"
+    ChecksumMsix = $msix.artifact.sha256
   }
 }
 
@@ -37,6 +53,8 @@ function global:au_SearchReplace {
     'tools\chocolateyInstall.ps1' = @{
       "(^\`$url64\s*=\s*)'.*'"      = "`${1}'$($Latest.URL64)'"
       "(^\`$checksum64\s*=\s*)'.*'" = "`${1}'$($Latest.Checksum64)'"
+      "(^\`$urlMsix\s*=\s*)'.*'"      = "`${1}'$($Latest.URLMsix)'"
+      "(^\`$checksumMsix\s*=\s*)'.*'" = "`${1}'$($Latest.ChecksumMsix)'"
     }
   }
 }
