@@ -2,8 +2,8 @@
 
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/126/WindowInspectorSetup-3.9.2.exe'
-$checksum              = 'd6ed4a6b638a7e9255be26cdb234971222a99322b556a4d7ff66e334b2dc37b2'
+$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/126/WindowInspectorSetup-3.9.3.exe'
+$checksum              = '670d02ac13947220d204135ccdce38c2ec7f9cb33a51d35f721700eb1996025f'
 $checksumType          = 'sha256'
 
 $packageArgs = @{

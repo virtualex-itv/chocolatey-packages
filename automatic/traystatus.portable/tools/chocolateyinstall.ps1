@@ -2,8 +2,8 @@
 
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/114/TrayStatus-5.2.1-x64.zip'
-$checksum              = '1d994f757f82f3fd7058167c516815e50f11d62f48396e1dee38c27b31751bb0'
+$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/114/TrayStatus-5.3-x64.zip'
+$checksum              = '404232f44cdd5f5e2ec08962dd809146213505bd9e8936cf03fb72b49c95b385'
 $checksumType          = 'sha256'
 
 $packageArgs = @{
