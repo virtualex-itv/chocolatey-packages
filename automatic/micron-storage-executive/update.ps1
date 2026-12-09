@@ -3,7 +3,9 @@ Import-Module "$PSScriptRoot\..\..\scripts\au_extensions.psm1"
 
 $releases = 'https://www.micron.com/products/ssd/storage-executive-software'
 
-# Page links only the msecli CLI now, so pin the still-hosted GUI installer.
+# The page once linked only the msecli CLI, so this pins the old GUI installer as a fallback.
+# Since 12.11 the page links the GUI installer again under a new asset id and file name
+# (storage-executive-12-11-112026-01-windows-64bit-setup.exe); the link match below takes it.
 # A bare 'windows.exe' match would pick up msecli-windows.exe instead.
 $fallbackUrl = 'https://assets.micron.com/adobe/assets/urn:aaid:aem:cbf18087-f8b5-4434-910b-15953998aa84/renditions/original/as/storageexecutive-windows.exe'
 
@@ -27,7 +29,7 @@ function global:au_GetLatest {
   if (-not $version) { throw "Could not find the Windows Storage Executive version on $releases ($lastProblem)" }
 
   $Url64 = $download_page.links |
-    Where-Object { $_.href -match 'storageexecutive-windows\.exe' } |
+    Where-Object { $_.href -match 'storage-?executive[^/]*windows[^/]*\.exe$' } |
     Select-Object -First 1 -ExpandProperty href
   if (-not $Url64) { $Url64 = $fallbackUrl }
 

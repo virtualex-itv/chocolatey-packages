@@ -2,8 +2,8 @@
 
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                    = 'https://assets.micron.com/adobe/assets/urn:aaid:aem:cbf18087-f8b5-4434-910b-15953998aa84/renditions/original/as/storageexecutive-windows.exe'
-$checksum               = '87e4a041ae3c405a2ccd5a3cbfc321fa9b46a5f6e599afe4a2d3edf61f0c5144'
+$url                    = 'https://assets.micron.com/adobe/assets/urn:aaid:aem:8e3fe14b-28ec-45e4-8274-1cad23b5ada0/renditions/original/as/storage-executive-12-11-112026-01-windows-64bit-setup.exe'
+$checksum               = 'b4b765452c1c6b21e99c55f730b0e288b90fb70561af4b02d3322b8a5b380708'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
