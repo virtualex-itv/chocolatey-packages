@@ -16,6 +16,8 @@ $packageArgs = @{
   checksumType          = $checksumType
   silentArgs            = '--mode unattended'
   validExitCodes        = @(0)
+  # Micron's CDN rejects Chocolatey's default User-Agent with a 269-byte HTML page; a browser one gets the file.
+  options               = @{ Headers = @{ 'User-Agent' = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' } }
 }
 
 Install-ChocolateyPackage @packageArgs
