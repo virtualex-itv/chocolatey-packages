@@ -5,6 +5,9 @@ Import-Module "$PSScriptRoot\..\..\scripts\au_extensions.psm1"
 $history_page  = 'https://www.stardock.com/products/start11/history'
 $download_page = 'https://www.stardock.com/products/start11/download-trial'
 
+# Since Dec 2026 the trial page links only the v3 installer; v2 is still served at its old CDN path.
+$fallbackUrls = @{ 2 = 'https://stardock.cachefly.net/software/Start11/v2/Start11v2_Setup.exe' }
+
 # Majors the history page does not list yet: version comes from the installer, cached by ETag + Content-Length in .\info
 $installerVersionMajors = @(3)
 
@@ -46,6 +49,7 @@ function global:au_GetLatest {
   $streams = @{}
   foreach ($major in 2, 3) {
     $Url = $urls | Where-Object { $_ -match "Start11v$($major)_" } | Select-Object -First 1
+    if (-not $Url) { $Url = $fallbackUrls[$major] }
     if (-not $Url) { throw "Could not find a Start11 v$major installer URL on $download_page" }
 
     if ($major -in $installerVersionMajors) {
