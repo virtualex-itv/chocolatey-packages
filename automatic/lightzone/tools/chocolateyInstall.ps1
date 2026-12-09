@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/ktgw0316/LightZone/releases/download/v5.1.1/LightZone-5.1.1-20261124T120341-windows-64bit.msi'
-$checksum64 = 'b11cd920b6bf004739b87a20b544a1a65138c4b59c4e5be3c53af53615798db3'
+$url64      = 'https://github.com/ktgw0316/LightZone/releases/download/v5.1.1/LightZone-5.1.1-20261124T120344-windows-64bit.msi'
+$checksum64 = '89f9ae36d807521ebeb7d3a80c8979d93cb54e4a20ab67afdf2750e1c984f90a'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
