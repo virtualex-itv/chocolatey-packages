@@ -9,8 +9,8 @@ function Get-Sha256([string]$Url, [string]$Digest) {
 function global:au_GetLatest {
   $release = Get-GitHubRelease win32ss supermium
 
-  # Tags are v<Chromium major>-r<revision>[.<patch>], e.g. v150-r2.01 -> 150.2.1.
-  if ($release.tag_name -notmatch '^v(?<major>\d+)-r(?<rev>\d+)(?:\.(?<patch>\d+))?$') { throw "Unexpected Supermium tag '$($release.tag_name)'" }
+  # Tags are v<Chromium major>-r<revision>[.<patch>]: r2.01 -> 2.1, r4_01 -> 4.1, and r350 (dot dropped) -> 3.50.
+  if ($release.tag_name -notmatch '^v(?<major>\d+)-r(?:(?<rev>\d+)[._](?<patch>\d+)|(?<rev>\d)(?<patch>\d{2})|(?<rev>\d{1,2}))$') { throw "Unexpected Supermium tag '$($release.tag_name)'" }
   $version = '{0}.{1}.{2}' -f $Matches['major'], $Matches['rev'], [int]$(if ($Matches['patch']) { $Matches['patch'] } else { '0' })
   $major = $Matches['major']
 
