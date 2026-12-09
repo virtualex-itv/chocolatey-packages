@@ -2,8 +2,8 @@
 
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/103/FileSeek-7.2-x64.zip'
-$checksum              = '0638d6e390f4bcedb472b14d02c3fc0f46592f352693ff4b5105d2750ccd3443'
+$url                   = 'https://binaryfortressdownloads.com/Download/BFSFiles/103/FileSeek-7.3-x64.zip'
+$checksum              = 'e6067adc317813c19385f7e3b1960d2bdbe293495c54c42e01f00ee0adbd8ef3'
 $checksumType          = 'sha256'
 
 $packageArgs = @{
