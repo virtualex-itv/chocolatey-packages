@@ -36,8 +36,18 @@ function global:au_GetLatest {
   # Match NuGet's nupkg filename so GitReleases can find it (11.08.082025.00 -> 11.8.82025).
   $version = ConvertTo-NuGetVersion $version
 
+  # Micron's asset host answers Get-RemoteChecksum with a 269-byte 'Request Rejected' page, but serves
+  # Chocolatey's own downloader with the same User-Agent the package sends. Hash through that path,
+  # and refuse anything too small to be the installer so an error page never becomes the checksum.
   $checksumType = 'sha256'
-  $checksum64 = Get-RemoteChecksum -Algorithm $checksumType -Url $Url64
+  Import-Module "$env:ChocolateyInstall\helpers\chocolateyInstaller.psm1" -Force -DisableNameChecking
+  $tmp = Join-Path $env:TEMP 'micron-storage-executive-setup.exe'
+  $headers = @{ 'User-Agent' = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' }
+  Get-WebFile -Url $Url64 -FileName $tmp -Options @{ Headers = $headers } | Out-Null
+  $size = (Get-Item $tmp).Length
+  if ($size -lt 10MB) { Remove-Item $tmp -Force; throw "Micron served $size bytes instead of the installer from $Url64" }
+  $checksum64 = (Get-FileHash $tmp -Algorithm $checksumType).Hash.ToLower()
+  Remove-Item $tmp -Force
 
   @{
     Url64             = $Url64
