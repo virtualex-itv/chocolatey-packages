@@ -3,7 +3,7 @@
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                   = 'https://geekuninstaller.com/geek.zip'
-$checksum              = 'b4eed5dfc430ecf74a7b2ab98ede605d32d51fcf79bb2a0878021ea88671cdc9'
+$checksum              = 'ec3ac0eb12ae9d744de10d3d220eac83e6f6435d963b6373ae674405aaf85aca'
 $checksumType          = 'sha256'
 
 $packageArgs = @{

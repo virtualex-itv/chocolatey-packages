@@ -3,7 +3,7 @@
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                    = 'https://stardock.cachefly.net/software/Fences/Fences7/Fences7_setup.exe'
-$checksum               = '9ba0d298489dbe1df2ef54830428482dd8ff06af026c2a139f78db05af740f3d'
+$checksum               = 'ff9daba11f82104b1e4221d417a9bf1d047c3d639978fc06e4a18e9f8b4efad3'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
