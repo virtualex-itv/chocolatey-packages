@@ -2,8 +2,8 @@
 
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                   = 'https://download.royalapps.com/RoyalServer/RoyalServerInstaller_5.04.51209.0.msi'
-$checksum              = 'ab9b572641d19b7d00917260048e86a7e485ca2ba245d46a7ab8ae7525f98bd3'
+$url                   = 'https://download.royalapps.com/RoyalServer/RoyalServerInstaller_26.0.1000.0.msi'
+$checksum              = '707c998cc865e1e14e6c4e8c539d3a2674694853551f8676247e4933d24bb47e'
 $checksumType          = 'sha256'
 
 $packageArgs = @{
