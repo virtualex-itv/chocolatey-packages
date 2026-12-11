@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64      = 'https://github.com/fosrl/windows-linux/releases/download/windows-0.19.0/pangolin-amd64-0.19.0.msi'
-$checksum64 = 'cf6a3f2f81d197bb72c327377d6651907d78fef04f569085d5140fa8ac7ba2de'
+$url64      = 'https://github.com/fosrl/windows-linux/releases/download/windows-0.19.2/pangolin-amd64-0.19.2.msi'
+$checksum64 = '9161fb8aec923e8a4b12304a249c0176a5fcba094a47e685d9602a7dc8c92761'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

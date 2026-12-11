@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-Setup-5.9.0.exe'
-$checksum64 = '1556d91cef30398aebbd756db22c5dae5ec7ebf4b3b1797ed3d900a824227d8e'
+$url64      = 'https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-Setup-5.10.0.exe'
+$checksum64 = 'c26fc9b081705dcee04ce919f7c91645defc98adb882103efc51859cbdde8328'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
