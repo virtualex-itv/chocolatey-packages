@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/PSerban93/Achievements/releases/download/1.3.3/Achievements-Setup-1.3.3.exe'
-$checksum64 = 'd1b7c882a310dc97925d69b7ca50864b05bf01a597a8b4c3e0eebe3093553b4d'
+$url64      = 'https://github.com/PSerban93/Achievements/releases/download/v1.3.4/Achievements-Setup-1.3.4.exe'
+$checksum64 = '53f43611fb61161a2dbc26c14dc12eff2fad0603a9d9f13e99dbb9ee3f306bdc'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
