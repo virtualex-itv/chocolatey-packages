@@ -2,12 +2,12 @@
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$urlArm64      = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5-arm64.msi'
-$checksumArm64 = '159420fbec0c1df5c3b60680e8b29c70053ec41053cb3e2538290f93a8f5159a'
-$url32         = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5-x86.msi'
-$checksum32    = '46277ef365084c00556ebc5952a53e7522be2d5cfe9959492923f61a30e9a252'
-$url64         = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5-amd64.msi'
-$checksum64    = 'd1ac89d55bbc069f17edc3b8f6cb5f22c279b91b39bec9b6c3bda0de9e9aeb9d'
+$urlArm64      = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-arm64.msi'
+$checksumArm64 = 'a1eee062b29e7cb4464e212d29aa7f2c7dad526ba2ac710d1d8070515e0b0e99'
+$url32         = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-x86.msi'
+$checksum32    = '3a0e9ac581a2e2e98b7ce4347beb3f6d81d1e73fab65c170c0e93fe8cce0ce71'
+$url64         = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-amd64.msi'
+$checksum64    = '9b7bef47bc3b6eb717118fc591413321eb0737c59b801c5347ec71dd25cab38b'
 
 $packageArgs = @{
   SoftwareName   = 'Tailscale'
