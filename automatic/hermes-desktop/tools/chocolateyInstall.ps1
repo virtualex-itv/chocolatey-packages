@@ -4,8 +4,8 @@ $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $url64      = 'https://hermes-assets.nousresearch.com/Hermes-Setup.exe'
 $checksum64 = 'cfc818adf831a748c61a407152a03c7a426ebee78f499d20a31fae2b5ac5d827'
-$urlMsix      = 'https://hermes-assets.nousresearch.com/releases/tag/rc.5-v1.0.4/HermesBundled-2026.8340.2061.0-win.msixbundle'
-$checksumMsix = '925ef82ec2004bd09c1c16aaa4bb576d408e9590b3ba29e3d4841584e13e5865'
+$urlMsix      = 'https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-2026.8388.516.0-win.msixbundle'
+$checksumMsix = 'c444b720426b2765509450ef338dd726e4e636bf9533d59097cd563057d84e7b'
 
 $pp = Get-PackageParameters
 if ($pp.MSIX -and $pp.Source) { throw 'Use /MSIX or /Source, not both.' }
