@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/Kieirra/murmure/releases/download/2.0.3/Murmure_x64.msi'
-$checksum64 = '4c991d1992cdd52e15fee91d0d73e043ec19f0ec31b4c3c8067a9d4f321f32a5'
+$url64      = 'https://github.com/Kieirra/murmure/releases/download/2.1.0/Murmure_x64.msi'
+$checksum64 = '9239508bbee3a67c6ec2658ebe0e0975930a6fce3246e7c0462eab97e6519666'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
