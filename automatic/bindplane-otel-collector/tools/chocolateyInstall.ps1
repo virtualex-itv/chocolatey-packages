@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64         = 'https://github.com/observIQ/bindplane-otel-collector/releases/download/v1.114.1/observiq-otel-collector.msi'
-$checksum64    = 'b7cde89279fe56f8bf232688c9dd1d93939bae66be1634db999d210298049689'
-$urlArm64      = 'https://github.com/observIQ/bindplane-otel-collector/releases/download/v1.114.1/observiq-otel-collector-arm64.msi'
-$checksumArm64 = 'a612cf4ecd25c8282bf1766e87272dd2068b1cabb32cdcc447acc02b86e277d5'
+$url64         = 'https://github.com/observIQ/bindplane-otel-collector/releases/download/v1.115.0/observiq-otel-collector.msi'
+$checksum64    = 'dd4c24e2837e05fc8bc08f14f5b8f0acb33a62fa7c004bd70c551dbf7c927077'
+$urlArm64      = 'https://github.com/observIQ/bindplane-otel-collector/releases/download/v1.115.0/observiq-otel-collector-arm64.msi'
+$checksumArm64 = '437e03649f1bb93b1d5831b98cd3185a39e2854c4b94e8f1d5c74781dd1415d8'
 
 # Chocolatey runs as an emulated x64 process on ARM64 Windows, so PROCESSOR_ARCHITECTURE reads AMD64 there
 $isArm64 = $env:PROCESSOR_IDENTIFIER.StartsWith('ARMv')
