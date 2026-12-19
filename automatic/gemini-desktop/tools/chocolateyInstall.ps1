@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://dl.google.com/release2/Google%20DeepMind/bbjau74bw5vuov7rllvmsictoy_1.28.1/GeminiSetup-1.28.1_uncompressed.exe'
-$checksum64 = 'b71149fcce28090bcf6d898201393b7fd5eafecf2d2dd78d15ea90bedb0e3a2a'
+$url64      = 'https://dl.google.com/release2/Google%20DeepMind/e65mvix7xfn4hi42qbek6shndy_1.29.2/GeminiSetup-1.29.2_uncompressed.exe'
+$checksum64 = 'b54523fdb2297ec3f27a090e906392ac9badfb81e06b92e6ab992fad6a1ddfde'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

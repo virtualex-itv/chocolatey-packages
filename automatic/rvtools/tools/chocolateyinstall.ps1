@@ -3,7 +3,7 @@
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                    = 'https://downloads.dell.com/rvtools/rvtools4.8.2.msi'
-$checksum               = 'a3f72e51f08b0308d2a85844c1b61d698e8b823cb3c0e3cb6bf3e8f5eb4dc01e'
+$checksum               = 'af9992080f8f449b83c62ef4fae258c7bfae66c640be3b9b414798f4f81eca58'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
