@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/harry0703/MangoDisk/releases/download/v3.0.1/MangoDisk-3.0.1-windows.exe'
-$checksum64 = 'dee58e2a7fb69090eae2cd3b9fc499bf0d18967532140e79b099eeee1c0059fc'
+$url64      = 'https://github.com/harry0703/MangoDisk/releases/download/v3.0.2/MangoDisk-3.0.2-windows.exe'
+$checksum64 = '7205e115f226ad555b9c9da6e659131a86526e0fca13322f5a2b5e377c00ce5b'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
