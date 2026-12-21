@@ -2,8 +2,8 @@
 
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                    = 'https://dl4jz3rbrsfum.cloudfront.net/software/PPP_Windows_v2.7.2.exe'
-$checksum               = '55f91efb8f22a6494561b671f9e7b8c4efc6cbc4438799b60214d3f131119747'
+$url                    = 'https://dl4jz3rbrsfum.cloudfront.net/software/PPP_Windows_v2.7.3.exe'
+$checksum               = '0a00f29c5985141f1a02ee74b21d1f00074d897e3b1f6292e6bc88226967a675'
 $checksumType           = 'sha256'
 
 $file = Join-Path $toolsDir 'PPP_Windows.exe'
