@@ -1,12 +1,12 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir = Split-Path $MyInvocation.MyCommand.Definition
 
-$url32         = 'https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip'
-$checksum32    = 'e50239362bb97170fe7faa69237fa8517bc88be349ed7fdf6d8fd47deee4382d'
-$url64         = 'https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip'
-$checksum64    = '94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489'
-$urlArm64      = 'https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip'
-$checksumArm64 = 'cedb739ff68b08641bb4943ae33b599c45e3a4dc9a6a4191d9415bd10bf972a5'
+$url32         = 'https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_386.zip'
+$checksum32    = 'e41c88354af09fd2735b5589fbc4d1c9982cb121a9fb8574dc272dccb5e99336'
+$url64         = 'https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_amd64.zip'
+$checksum64    = '3ce26749607c2068d12be62b618bd725284884c81f5a2ef76332c00b652bf950'
+$urlArm64      = 'https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_arm64.zip'
+$checksumArm64 = 'dad92985c81a87c8f8a31efdf88b3051bbdc59f1f72b7bb4f393d428ba911f55'
 
 # Chocolatey runs as an emulated x64 process on ARM64 Windows, so PROCESSOR_ARCHITECTURE reads AMD64 there
 $isArm64 = $env:PROCESSOR_IDENTIFIER.StartsWith('ARMv')
