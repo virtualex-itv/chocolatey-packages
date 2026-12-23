@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://cdn.cypress.io/desktop/16.6.0/win32-x64/cypress.zip'
-$checksum64 = '2f0ca216838f813b3e88277884d4a2bc04b3a3447610c766979a985fc9c220e3'
+$url64      = 'https://cdn.cypress.io/desktop/16.7.0/win32-x64/cypress.zip'
+$checksum64 = '7d9bd90859fa60363fa51d2fb29dd6a8c1ad25431111a3b0a3877b4247f47e41'
 
 $installDir = Join-Path (Get-ToolsLocation) 'Cypress'
 
