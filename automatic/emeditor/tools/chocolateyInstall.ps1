@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://download.emeditor.com/emed64_26.5.1.msi'
-$checksum64 = 'b6f2b1db095f4ce85b7cf21b82522408bd13ef327417a4e4d494dc123463c631'
+$url64      = 'https://download.emeditor.com/emed64_26.5.2.msi'
+$checksum64 = 'bb61a1e95ec33f41f244481725ec37e2c1d64bcabd30f0c19b206b1eb03f03cd'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
