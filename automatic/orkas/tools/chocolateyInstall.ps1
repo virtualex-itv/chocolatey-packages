@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/Orkas-AI/Orkas/releases/download/v2026.12.11/Orkas.Setup.3.0.1.exe'
-$checksum64 = '71008ac30cb72b864c12e4c7c43ed1168ebf5df357d6d0c311884eeff6365166'
+$url64      = 'https://github.com/Orkas-AI/Orkas/releases/download/v2026.12.25/Orkas.Setup.3.5.1.exe'
+$checksum64 = '18ad00a78374ffd623d8cef3eac6c80a92280f2d351f0d1339fcad3a5f4b8c8d'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
