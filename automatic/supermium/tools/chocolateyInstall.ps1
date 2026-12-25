@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url32      = 'https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_32_setup.exe'
-$checksum32 = '16b16956326ea3f6d7494f2b2a3bb5b50ae686cd39d4029151b9d7208b4b70a7'
-$url64      = 'https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup_win10_11.exe'
-$checksum64 = '256cd927dd30cc0be22204efca3473005e295c3c38143163d29038935bfcd584'
+$url32      = 'https://github.com/win32ss/supermium/releases/download/v150-r4/supermium_150_32_setup.exe'
+$checksum32 = '51bc4b091b48033eaf92fb6636e1f50d5968832bc7b2b7c97a3a69ffa6dd1cba'
+$url64      = 'https://github.com/win32ss/supermium/releases/download/v150-r4/supermium_150_64_setup_win10_11.exe'
+$checksum64 = '79a4e7543922b6eb18c910cc3ccb269982b4bfd6294984c76ad1fd5d9041c632'
 
 # The installer is a 7-Zip self-extractor around Supermium's own setup: -y answers the
 # extractor's prompt, the rest goes to setup (--system-level = all users, --shortcuts = Start menu and desktop).
