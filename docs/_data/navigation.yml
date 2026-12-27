@@ -67,6 +67,8 @@ toc:
         url: /packages/groupy.html
       - page: "Gum"
         url: /packages/gum.html
+      - page: "helm-docs"
+        url: /packages/helmdocs.html
       - page: "Hermes Desktop"
         url: /packages/hermesdesktop.html
       - page: "Hydrogen"
