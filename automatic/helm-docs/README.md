@@ -1,4 +1,4 @@
-# <img src="https://cdn.jsdelivr.net/gh/virtualex-itv/chocolatey-packages@8b7edec3a7c2681925bc439c04af835fbd194459/icons/helm-docs.png" width="48" height="48"/> [helm-docs](https://community.chocolatey.org/packages/helm-docs)
+# <img src="https://cdn.jsdelivr.net/gh/virtualex-itv/chocolatey-packages@01947f3e51cecfeab08fc5fc3e0eaa5a680e988e/icons/helm-docs.png" width="48" height="48"/> [helm-docs](https://community.chocolatey.org/packages/helm-docs)
 
 helm-docs generates a Markdown README for each Helm chart. The README includes chart metadata and a table of values, types, defaults and descriptions, taken from comments in values.yaml.
 

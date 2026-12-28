@@ -1,4 +1,4 @@
-# <img src="https://cdn.jsdelivr.net/gh/virtualex-itv/chocolatey-packages@8b7edec3a7c2681925bc439c04af835fbd194459/icons/helm-docs.png" width="32" height="32"/> [![helm-docs](https://img.shields.io/chocolatey/v/helm-docs.svg?label=helm-docs)](https://community.chocolatey.org/packages/helm-docs) [![helm-docs](https://img.shields.io/chocolatey/dt/helm-docs.svg)](https://community.chocolatey.org/packages/helm-docs)
+# <img src="https://cdn.jsdelivr.net/gh/virtualex-itv/chocolatey-packages@01947f3e51cecfeab08fc5fc3e0eaa5a680e988e/icons/helm-docs.png" width="32" height="32"/> [![helm-docs](https://img.shields.io/chocolatey/v/helm-docs.svg?label=helm-docs)](https://community.chocolatey.org/packages/helm-docs) [![helm-docs](https://img.shields.io/chocolatey/dt/helm-docs.svg)](https://community.chocolatey.org/packages/helm-docs)
 
 ## Usage
 
