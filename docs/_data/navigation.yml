@@ -101,6 +101,8 @@ toc:
         url: /packages/marcsupdater.html
       - page: "Micron Storage Executive"
         url: /packages/micronstorageexecutive.html
+      - page: "Mimik"
+        url: /packages/mimik.html
       - page: "[Retired] ModernMix"
         url: /packages/modernmix.html
       - page: "Mole CLI for Windows"
