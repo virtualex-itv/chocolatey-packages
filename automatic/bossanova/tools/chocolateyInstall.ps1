@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://bsnv.app/releases/windows-x64/0.1.54/Bossanova-Setup.exe'
-$checksum64 = '2391a4e94abeb66cc355b2e8c9d6f3a9f2046cd29580d9fb07ba3bce2d25c3fb'
+$url64      = 'https://bsnv.app/releases/windows-x64/0.1.55/Bossanova-Setup.exe'
+$checksum64 = 'af961c4d311ae872ac137dec10c784fa2fe3e75b7e35d05ed5575fab9e8a379b'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
