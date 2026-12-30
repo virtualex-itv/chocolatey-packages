@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $url64            = 'https://dl.paragon-software.com/demo/Paragon-1081-FRU_WinInstallDemo_x64.exe'
-$checksum64       = '07f049522c901624007b42426add7b3c15f707ccc37e973ba94ecdf82d70f0ca'
+$checksum64       = 'c4b586afc4be78bd77470a802a91156537f3852b2f01d8e6f2e5760a5e950422'
 $urlArm64         = 'https://dl.paragon-software.com/demo/Paragon-1081-FRU_WinInstallDemo_arm64.exe'
-$checksumArm64    = '3e17a13289dc6b5b3ed90993857b4d4dd8ff4a5f1a1c977c5ba252d306610cd5'
+$checksumArm64    = 'bd94c562e036c4f9318b3c0d23ff341a390c316d8d02b12e9bae05c50e70d5ef'
 
 # Chocolatey runs as an emulated x64 process on ARM64 Windows, so read the CPU name instead of PROCESSOR_ARCHITECTURE.
 $isArm64 = $env:PROCESSOR_IDENTIFIER.StartsWith('ARMv')
