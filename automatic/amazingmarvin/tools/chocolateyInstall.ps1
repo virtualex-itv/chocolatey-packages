@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url      = 'https://s3.amazonaws.com/amazingmarvin/Marvin+Setup+1.72.1.exe'
-$checksum = 'bbb11a022e5fc7138ad528b22cec1dccb53764b992f21e8742ef26b01ea70b4f'
+$url      = 'https://s3.amazonaws.com/amazingmarvin/Marvin+Setup+1.73.0.exe'
+$checksum = '80a6e1830194b7b9058af52a35de43b3f9572d5e4fe28aff9be3068d043160fd'
 
 $file = Get-ChocolateyWebFile -PackageName $env:ChocolateyPackageName `
   -FileFullPath (Join-Path $env:TEMP "$env:ChocolateyPackageName-$env:ChocolateyPackageVersion.exe") `
