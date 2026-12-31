@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64      = 'https://github.com/LifetimeLabsHQ/PrivacyNotes.app/releases/download/v1.0.17/PrivacyNotes_1.0.17_x64-setup.exe'
-$checksum64 = '7a506bc047c84a8389c95f6c2129dd8e342de49e6275820b762bd8199db9f0d6'
+$url64      = 'https://github.com/LifetimeLabsHQ/PrivacyNotes.app/releases/download/v1.0.95/PrivacyNotes_1.0.95_x64-setup.exe'
+$checksum64 = '1232f99e6ba03ede675fc354a9c67430c1cb3dead52e5e69f737c82d03b34aa4'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
