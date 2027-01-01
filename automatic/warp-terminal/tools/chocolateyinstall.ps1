@@ -2,8 +2,8 @@
 
 $toolsDir               = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url                    = 'https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/WarpSetup.exe'
-$checksum               = '2c174328b2244d64b306b7ec02875a4f8c507e3e88a19caefe5a603370e2a03a'
+$url                    = 'https://releases.warp.dev/stable/v0.2026.12.30.08.15.stable_01/WarpSetup.exe'
+$checksum               = 'fbc430efed1fef91b9a2789a40bbcb1f6d71d9189065ba51e4f4eaece28f7d92'
 $checksumType           = 'sha256'
 
 $packageArgs = @{
